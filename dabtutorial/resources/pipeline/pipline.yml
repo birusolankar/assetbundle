@@ -1,0 +1,15 @@
+resources:
+  pipelines:
+    pipeline_demopipeline:
+      name: demopipeline
+      libraries:
+        - glob:
+            include: /Workspace/Users/biru808081@gmail.com/assetbundle/dabtutorial/src/pipeline/transformations/**
+      schema: bronze
+      continuous: false
+      development: false
+      photon: true
+      channel: CURRENT
+      catalog: ${var.catalog_name}
+      serverless: true
+      root_path: /Workspace/Users/biru808081@gmail.com/New Pipeline 2026-07-13 12:05 (2)
